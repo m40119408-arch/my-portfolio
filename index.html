@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محمد امین | برنامه‌نویس فرانت‌اند</title>
+
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- پس‌زمینه متحرک -->
+    <div id="particles-js"></div>
+
+    <!-- هدر -->
+    <header>
+
+        <button class="menu-btn">☰</button>
+
+        <nav>
+            <a href="#">خانه</a>
+            <a href="#about">درباره من</a>
+            <a href="#skills">مهارت‌ها</a>
+            <a href="#works">نمونه‌کارها</a>
+            <a href="#contact">تماس با من</a>
+        </nav>
+
+    </header>
+
+    <!-- معرفی -->
+    <section id="about" class="reveal">
+
+        <img src="profile.png" class="gallery-img" alt="محمد امین">
+
+        <h1>سلام، من محمد امین زاروزایی هستم 👋</h1>
+
+        <p id="typing"></p>
+
+        <a href="#works" class="btn">
+            مشاهده نمونه‌کارها
+        </a>
+
+        <a href="resume.pdf" class="btn" download>
+            📄 دانلود رزومه
+        </a>
+
+    </section>
+
+    <!-- مهارت‌ها -->
+    <section id="skills" class="reveal">
+
+        <h2>مهارت‌های من</h2>
+
+        <div class="skill">
+            <p>HTML</p>
+
+            <div class="bar">
+                <div class="html"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>CSS</p>
+
+            <div class="bar">
+                <div class="css"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>JavaScript</p>
+
+            <div class="bar">
+                <div class="js"></div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- آمار -->
+    <section id="stats" class="reveal">
+
+        <div class="stat">
+            <h2 class="counter" data-target="20">0</h2>
+            <p>پروژه انجام شده</p>
+        </div>
+
+        <div class="stat">
+            <h2 class="counter" data-target="10">0</h2>
+            <p>مشتری راضی</p>
+        </div>
+
+        <div class="stat">
+            <h2 class="counter" data-target="2">0</h2>
+            <p>سال تجربه</p>
+        </div>
+
+    </section>
+        <!-- نمونه کارها -->
+    <section id="works" class="reveal">
+
+        <h2>نمونه‌کارهای من</h2>
+
+        <div class="work">
+
+            <img src="profile.png" class="gallery-img" alt="نمونه کار">
+
+            <h3>سایت فروشگاهی</h3>
+
+            <p>طراحی سایت فروشگاهی با HTML، CSS و JavaScript</p>
+
+        </div>
+
+        <div class="work">
+
+            <img src="profile.png" class="gallery-img" alt="نمونه کار">
+
+            <h3>سایت شخصی</h3>
+
+            <p>طراحی سایت شخصی و ریسپانسیو</p>
+
+        </div>
+
+    </section>
+
+    <!-- تماس با من -->
+    <section id="contact" class="reveal">
+
+        <h2>تماس با من</h2>
+
+        <form action="https://formsubmit.co/m40119408@gmail.com" method="POST">
+
+            <input type="text" name="name" placeholder="نام شما" required>
+
+<input type="email" name="email" placeholder="ایمیل شما" required>
+
+<textarea name="message" placeholder="پیام شما" required></textarea>
+<input type="hidden" name="_captcha" value="false">
+
+<input type="hidden" name="_template" value="table">
+
+<input type="hidden" name="_subject" value="پیام جدید از سایت">
+
+            <button type="submit" class="btn">
+                ارسال پیام
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- دکمه بازگشت به بالا -->
+    <button id="topBtn">⬆</button>
+
+    <!-- دکمه تغییر تم -->
+    <button id="theme-toggle">🌙</button>
+
+    <!-- Lightbox -->
+    <div id="lightbox">
+
+        <span id="close">&times;</span>
+
+        <img id="lightbox-img" src="" alt="نمونه کار">
+
+    </div>
+<footer>
+
+    <h3>محمدامین زاروزایی</h3>
+
+    <p>طراح سایت و توسعه‌دهنده Front-End</p>
+
+  <div class="socials">
+
+    <a href="mailto:m40119408@gmail.com" title="ایمیل">
+        <i class="fa-solid fa-envelope"></i>
+    </a>
+
+    <a href="https://splus.ir/Tarahsait" target="_blank" title="سروش">
+        <i class="fa-solid fa-comment"></i>
+    </a>
+
+</div>
+
+    <p class="copyright">
+        © 2026 تمامی حقوق محفوظ است.
+    </p>
+
+</footer>
+    <!-- کتابخانه Particles -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+
+    <!-- فایل جاوااسکریپت -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
